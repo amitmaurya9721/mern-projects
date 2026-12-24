@@ -1,6 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
-
+import Tasks from "./Tasks.jsx";
 export default function App() {
   const [isLogin, setIsLogin] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", password: "" });
@@ -37,6 +37,7 @@ export default function App() {
     return (
       <div>
         <h2>Welcome, {user}</h2>
+        <Tasks />
         <button onClick={logout}>Logout</button>
       </div>
     );
