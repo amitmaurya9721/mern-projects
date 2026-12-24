@@ -52,8 +52,8 @@ export default function App() {
         <button>{isLogin ? "Login" : "Register"}</button>
       </form>
       <p>{message}</p>
-      <button onClick={() => setIsLogin(!isLogin)}>
-        {isLogin ? "Naya account banayein" : "Pehle se account hai? Login"}
+<button onClick={() => { setIsLogin(!isLogin); setMessage(""); }}>
+          {isLogin ? "Naya account banayein" : "Pehle se account hai? Login"}
       </button>
     </div>
   );
