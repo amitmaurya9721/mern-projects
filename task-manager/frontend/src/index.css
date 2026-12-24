@@ -50,3 +50,11 @@ form button { flex-grow: 1; }
 
 #root > div > div > div span { flex: 1; overflow-wrap: anywhere; }
 #root > div > div > div button { background: #ef4444; }
+body { background: #17101c; }
+
+button, input[type="checkbox"] { cursor: pointer; }
+
+button { transition: 0.2s; }
+button:hover { transform: scale(1.05); }
+button:active,
+#root > div > div > div button:active { background: #22c55e; }
